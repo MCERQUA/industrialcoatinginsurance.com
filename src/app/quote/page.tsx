@@ -342,6 +342,7 @@ export default function QuotePage() {
                     formName="quote"
                     tradeName="Industrial Coating"
                     endpoint="/__forms.html"
+                    errorMessage={COPY.quote.errorMessage}
                     options={{ yn: true, feinRequired: false }}
                     defaults={{ coverageTypes: "General Liability" }}
                     classes={{
